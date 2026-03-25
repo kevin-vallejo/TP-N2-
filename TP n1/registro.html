@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Formulario de Registro</h1>
+    </header>
+    <nav>
+        <a href="index.html">Volver</a>
+    </nav>
+    <main>
+        <form>
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" required>
+            <br>
+            <label for="Fecha">Fecha:</label>
+            <input type="date" id="Fecha"required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <br>
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" required>
+            <br>
+            <p>animatronico favorito</p>
+            <select name="animatronico" id="animatronico"> 
+                <option value="Freddy">Freddy</option>
+                <option value="Golden Freddy">Golden Freddy</option>
+                <option value="Foxy">Foxy</option>
+                <option value="Bonnie">Bonnie</option>
+            </select>
+            <label for="vip">Membresia VIP</label>
+            <input type="radio" name="vip" required>
+            <label for="vip">Membresia Gratis</label>
+            <input type="radio" name="vip" required>    
+            <br>
+            <label for="Terminos">Aceptar terminos y condiciones</label>
+            <input type="checkbox" id="Terminos" required>   
+            <br>
+            <button type="submit" onclick="enviarFormulario()">Enviar</button>
+
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
